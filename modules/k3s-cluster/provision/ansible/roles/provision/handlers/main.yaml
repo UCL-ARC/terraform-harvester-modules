@@ -1,0 +1,13 @@
+---
+- name: Check whether a reboot is required
+  ansible.builtin.command: dnf needs-restarting -r
+  register: needs_restarting
+  changed_when: false
+  failed_when: needs_restarting.rc not in [0, 1]
+  listen: Reboot if required
+
+- name: Reboot into the kernel that matches kernel-modules-extra
+  ansible.builtin.reboot:
+    reboot_timeout: 600
+  when: needs_restarting.rc == 1
+  listen: Reboot if required
