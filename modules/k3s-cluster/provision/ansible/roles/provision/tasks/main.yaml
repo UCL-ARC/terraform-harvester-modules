@@ -8,6 +8,9 @@
     ansible_facts['os_family'] == "RedHat" and
     ansible_facts['distribution_major_version'] == "10"
 
+- name: Reboot now if kernel-modules-extra needs a different kernel
+  ansible.builtin.meta: flush_handlers
+
 - name: Load required kernel modules
   community.general.modprobe:
     name: "{{ item }}"
