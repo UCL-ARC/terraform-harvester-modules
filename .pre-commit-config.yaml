@@ -90,36 +90,42 @@ repos:
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/k3s-cluster
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/k3s-cluster/provision
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/kairos-k3s-cluster
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/virtual-machine
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/kubeconfig
       - id: terraform-docs-go
         args:
           - markdown
+          - --lockfile=false
           - --output-file
           - README.md
           - modules/vault-k8s-config
