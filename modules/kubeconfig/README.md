@@ -4,15 +4,15 @@
 | Name | Version |
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.2.0 |
-| <a name="requirement_ansible"></a> [ansible](#requirement\_ansible) | 1.5.1 |
-| <a name="requirement_local"></a> [local](#requirement\_local) | 2.9.1 |
+| <a name="requirement_ansible"></a> [ansible](#requirement\_ansible) | >= 1.5.0 |
+| <a name="requirement_local"></a> [local](#requirement\_local) | >= 2.9.1 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_ansible"></a> [ansible](#provider\_ansible) | 1.5.1 |
-| <a name="provider_local"></a> [local](#provider\_local) | 2.9.1 |
+| <a name="provider_ansible"></a> [ansible](#provider\_ansible) | >= 1.5.0 |
+| <a name="provider_local"></a> [local](#provider\_local) | >= 2.9.1 |
 
 ## Modules
 
@@ -22,10 +22,10 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
-| [ansible_playbook.kubeconfig](https://registry.terraform.io/providers/ansible/ansible/1.5.1/docs/resources/playbook) | resource |
-| [local_file.ssh_signed_public_key](https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/resources/file) | resource |
-| [local_sensitive_file.ssh_private_key](https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/resources/sensitive_file) | resource |
-| [local_file.kubeconfig](https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/data-sources/file) | data source |
+| [ansible_playbook.kubeconfig](https://registry.terraform.io/providers/ansible/ansible/latest/docs/resources/playbook) | resource |
+| [local_file.ssh_signed_public_key](https://registry.terraform.io/providers/hashicorp/local/latest/docs/resources/file) | resource |
+| [local_sensitive_file.ssh_private_key](https://registry.terraform.io/providers/hashicorp/local/latest/docs/resources/sensitive_file) | resource |
+| [local_file.kubeconfig](https://registry.terraform.io/providers/hashicorp/local/latest/docs/data-sources/file) | data source |
 
 ## Inputs
 
